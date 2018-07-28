@@ -4,4 +4,4 @@ Best Buy
 api_key: 
 
 Walmart
-api_key: 
+api_key = "anrtcd5dheh9758z5wgdy677"
