@@ -1,0 +1,7 @@
+Set-up information
+
+Best Buy
+API_key = "apiKey=Jz4AJitfYbGIGGaOuTR09"
+
+Walmart
+API_key = "anrtcd5dheh9758z5wgdy677"  # Craig's key
